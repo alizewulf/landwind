@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "Live Preview",
+			"workspacePath": "/home/alize/Рабочий стол/SCSS",
+			"problemMatcher": [],
+			"label": "Live Preview: Uruchom serwer",
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			}
+		}
+	]
+}

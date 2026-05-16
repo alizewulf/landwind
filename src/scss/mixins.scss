@@ -1,0 +1,15 @@
+@mixin button($bgcolor) {
+    background-color: $bgcolor;
+    border-radius: 8px;
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+
+@mixin card {
+    width: 400px;
+    height: 560px;
+    border: 1px #E5E7EB solid;
+    box-shadow: 2px 2px 2px 2px #E5E7EB;
+    box-sizing: border-box;
+}
